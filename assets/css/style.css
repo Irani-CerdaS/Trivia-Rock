@@ -1,0 +1,98 @@
+/* Configuración General */
+body {
+    background-color: #0b0b0b; /* Fondo oscuro tipo Rock */
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+}
+
+/* Navbar */
+nav.navbar {
+    background-color: #000 !important;
+    padding: 15px 40px;
+    border-bottom: 1px solid #333;
+    font-size: 85px; /* tamaño de letra aumentado */
+}
+
+/* Contenedor de la Banda (El antiguo Sidebar ahora es una tarjeta) */
+.band-card {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #222;
+    transition: all 0.5s ease;
+}
+
+#band-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    filter: grayscale(20%); /* Efecto estético rockero */
+}
+
+/* Botones de Respuesta */
+.answer-btn {
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    border: 2px solid #444;
+    background: transparent;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.answer-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.answer-btn.correct {
+    background-color: #28a745 !important;
+    border-color: #28a745 !important;
+    color: white !important;
+}
+
+.answer-btn.wrong {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: white !important;
+}
+
+/* Botón Siguiente */
+#nextBtn {
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    display: none; /* Se controla por JS */
+}
+
+/* Animación de entrada */
+#quizContainer, #sidebar {
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#startBtn {
+    background-color: #222;       /* fondo oscuro */
+    color: #fff;                  /* texto blanco */
+    border: 2px solid #fff;       /* borde blanco */
+    font-size: 1.2rem;            /* un poco más pequeño */
+    font-weight: bold;            
+    letter-spacing: 1.5px;        /* menos espaciado */
+    padding: 10px 25px;           /* tamaño más compacto */
+    border-radius: 8px;           
+    transition: all 0.2s ease;    /* transición más rápida */
+    box-shadow: 0 0 5px #ff0000;  /* efecto rojo más sutil */
+}
+
+#startBtn:hover {
+    background-color: #fff;       
+    color: #000;                  
+    box-shadow: 0 0 10px #ff0000; /* neón más suave */
+    transform: scale(1.02);       /* leve zoom */
+    cursor: pointer;              
+}
