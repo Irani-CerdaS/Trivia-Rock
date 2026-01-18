@@ -18,14 +18,14 @@ const questions = [
     answers: ["Eddie Van Halen", "Slash", "Jimmy Page", "Kirk Hammett"],
     correct: 0,
     band: "Van Halen",
-    image: "./assets/img/Van Halen.jfif"
+    image: "/assets/img/Van_Halen.jfif"
   },
   {
     question: "¿Qué canción de Oasis aparece en la película 'El Efecto Mariposa'?",
     answers: ["Wonderwall", "Don't Look Back in Anger", "Stop Crying Your Heart Out", "Champagne Supernova"],
     correct: 2,
     band: "Oasis",
-    image: "./assets/img/Oasis.jfif"
+    image: "/assets/img/Oasis.jfif"
 
   },
   {
@@ -33,7 +33,7 @@ const questions = [
     answers: ["The King", "The Boss", "The Bossanova", "The Jester"],
     correct: 1,
     band: "Bruce Springsteen",
-    image: "/assets/img/Bruce Springsteen.jfif"
+    image: "/assets/img/Bruce_Springsteen.jfif"
   },
   {
     question: "¿Cómo se llama el último álbum de Queen?",
@@ -47,7 +47,7 @@ const questions = [
     answers: ["John Lennon", "Paul McCartney", "George Harrison", "Ringo Starr"],
     correct: 1,
     band: "The Beatles",
-    image: "/assets/img/The Beatles.jpg"
+    image: "/assets/img/The_Beatles.jpg"
   },
   {
     question: "¿En qué año fue lanzada la canción 'Separate Ways (Worlds Apart)' de Journey?",
@@ -62,28 +62,28 @@ const questions = [
     answers: ["The Real Thing", "Angel Dust", "King for a Day... Fool for a Lifetime", "Album of the Year"],
     correct: 1,
     band: "Faith No More",
-    image: "/assets/img/Faith no More.jfif"
+    image: "/assets/img/Faith_no_More.jfif"
   },
   {
     question: "¿Quién fue el vocalista principal de The Who?",
     answers: ["Pete Townshend", "Roger Daltrey", "John Entwistle", "Keith Moon"],
     correct: 1,
     band: "The Who",
-    image: "./assets/img/The Who.jfif"
+    image: "/assets/img/The_Who.jfif"
   },
   {
     question: "¿Qué banda británica lanzó el álbum 'The Dark Side of the Moon'?",
     answers: ["Queen", "The Who", "Led Zeppelin", "Pink Floyd"],
     correct: 3,
     band: "Pink Floyd",
-    image: "./assets/img/Pink Floyd.jfif"
+    image: "/assets/img/Pink_Floyd.jfif"
   },
   {
     question: "¿Cuál de estos álbumes de Def Leppard NO fue lanzado en los años 80?",
     answers: ["Hysteria", "Pyromania", "Adrenalize", "On Through the Night"],
     correct: 2,
     band: "Def Leppard",
-    image: "/assets/img/Def Leppard.jfif"
+    image: "/assets/img/Def_Leppard.jfif"
 
   }
 ];
@@ -160,7 +160,7 @@ nextBtn.addEventListener("click", () => {
   } else {
     questionEl.textContent = "🎉 Trivia terminada";
     answersEl.innerHTML = "";
-    feedbackEl.textContent = "We will, we will rock you!”";
+    feedbackEl.textContent = "We will, we will rock you!";
     nextBtn.style.display = "none";
     timerEl.textContent = "";
     sidebar.style.display = "none";
